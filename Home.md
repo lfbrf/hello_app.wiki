@@ -30,5 +30,5 @@
 Use the command identified in the previous exercise to inspect the activity on your application. <br/>
 ` ` O comando e `heroku logs`
 2)What was the most recent event? (This command is often useful when debugging production apps.)<br/>
-` `  Process exited with status 0
+` `  2017-08-15T00:54:12.530869+00:00 heroku[web.1]:Process exited with status 0
 
