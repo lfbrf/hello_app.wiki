@@ -21,7 +21,7 @@
 3)By following the example of the hello action in Listing 1.8, add a second action called goodbye that renders the text “goodbye, world!”. Edit the routes file from Listing 1.10 so that the root route goes to goodbye instead of to hello (Figure 1.14). <br/>
   ` `Segui oque foi proposto, troquei a rota e acao e a amensagem “goodbye, world!” foi exibida corretamente.<br/>
 ## Parte 4
-1)By making the same change as in Section 1.3.4.1, arrange for your production app to display “hola, mundo!”.
+1)By making the same change as in Section 1.3.4.1, arrange for your production app to display “hola, mundo!”.<br/>
  ` `Mudei oque e pedido e exibe normalmente
-2)As in Section 1.3.4.1, arrange for the root route to display the result of the goodbye action. When deploying, confirm that you can omit master in the Git push, as in git push heroku.
+2)As in Section 1.3.4.1, arrange for the root route to display the result of the goodbye action. When deploying, confirm that you can omit master in the Git push, as in git push heroku.<br/>
  ` `Pode omitir o master, testei e funcionou.
