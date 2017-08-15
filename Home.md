@@ -1,9 +1,9 @@
 # Chapter 1
 ## Parte 1
 
-.1)Which website hosts the Ruby gem for Ruby on Rails? Hint: When in doubt, Google it. <br />
+<ul>1)Which website hosts the Ruby gem for Ruby on Rails? Hint: When in doubt, Google it. <br /> </ul>
  
-https://rubygems.org/ <br/> 
+<li>https://rubygems.org/ <br/> </li>
 2)What is the current version number of Rails? <br/>
   5.1.3 <br/>
 3)As of this moment, how many total times has Ruby on Rails been downloaded? <br/>
