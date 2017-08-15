@@ -25,3 +25,7 @@
  ` `Mudei oque e pedido e exibe normalmente
 2)As in Section 1.3.4.1, arrange for the root route to display the result of the goodbye action. When deploying, confirm that you can omit master in the Git push, as in git push heroku.<br/>
  ` `Pode omitir o master, testei e funcionou.
+## Parte 5
+Run heroku help to see a list of Heroku commands. What is the command to display logs for an app?
+Use the command identified in the previous exercise to inspect the activity on your application. What was the most recent event? (This command is often useful when debugging production apps.)<br/>
+` ` O comando e heroku logs
