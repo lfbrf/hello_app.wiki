@@ -27,5 +27,8 @@
  ` `Pode omitir o master, testei e funcionou.
 ## Parte 5
 1)Run heroku help to see a list of Heroku commands. What is the command to display logs for an app?
-Use the command identified in the previous exercise to inspect the activity on your application. What was the most recent event? (This command is often useful when debugging production apps.)<br/>
+Use the command identified in the previous exercise to inspect the activity on your application. <br/>
 ` ` O comando e `heroku logs`
+2)What was the most recent event? (This command is often useful when debugging production apps.)<br/>
+` `  Process exited with status 0
+
